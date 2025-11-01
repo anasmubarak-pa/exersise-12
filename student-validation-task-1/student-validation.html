@@ -1,0 +1,34 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        Name: <input type="text" maxlength="24" id="name"><br><br>
+        Age: <input type="number" name="age" value="18" max="30" id="age"><br><br>
+        Address <textarea name="" id="address" maxlength="300"></textarea><br><br>
+        Gender: 
+        <select name="gender" id="gender">
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select><br><br>
+        Passed previous Exams:
+        Yes:- <input type="radio" name="pass-state" id="" value="Yes">
+        No:- <input type="radio" name="pass-state" id="" value="No"><br><br>
+        Favourite subject:- 
+        Maths<input type="checkbox" name="fav-subj" id="" value="Maths">
+        English<input type="checkbox" name="fav-subj" id="" value="English">
+        Science<input type="checkbox" name="fav-subj" id="" value="Science">
+        Malayalam<input type="checkbox" name="fav-subj" id="" value="Malayalam"><br><br>
+        <button id="clear" class="hidden">Clear</button>
+    </form>
+    <button id="submit" onclick="validate()">Submit</button>
+    <div class="warning-text" style="color: red;"></div>
+    <ul class="prev-list"></ul>
+    <div class="text-area"></div>
+</body>
+<script src="student-validation.js"></script>
+</html>
