@@ -11,6 +11,9 @@ let submit = document.getElementById('submit')
 let warningarea = document.getElementsByClassName('warning-text')[0] 
 let prevlist = document.getElementsByClassName('prev-list')[0] 
 let textArea = document.getElementsByClassName('text-area')[0] 
+let nameAfter = document.getElementById('name-after')
+let ageAfter = document.getElementById('age-after')
+let addressAfter= document.getElementById('address-after')
 let subjList = {
     'Maths':0,
     'English':0,
@@ -171,3 +174,34 @@ if(localStorage.getItem('studentdetails'))
 }}
 
 fetchData()
+
+nameField.addEventListener('focusout',(e)=>{
+    if(!e.target.value)
+    {
+        nameAfter.innerText = 'field cannot be empty'
+        console.log('field cannot be empty')
+    }else{
+        nameAfter.innerText = ''
+    }
+})
+
+ageField.addEventListener('focusout',(e)=>{
+    if(!e.target.value)
+    {
+        ageAfter.innerText = 'field cannot be empty'
+        console.log('field cannot be empty')
+    }else{
+        ageAfter.innerText = ''
+    }
+})
+
+addressField.addEventListener('focusout',(e)=>{
+    if(!e.target.value)
+    {
+        addressAfter.innerText = 'field cannot be empty'
+        console.log('field cannot be empty')
+    }
+    else{
+        addressAfter.innerText = ''
+    }
+})
